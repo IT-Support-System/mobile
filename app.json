@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Auth Mobile App",
+    "slug": "auth-mobile-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "authmobileapp",
+    "android": {
+      "package": "com.example.authmobileapp"
+    }
+  }
+}
