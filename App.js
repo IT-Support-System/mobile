@@ -5,6 +5,8 @@ import { SessionProvider, useSession } from './src/auth/SessionContext';
 import RootNavigator from './src/navigation/RootNavigator';
 import StartupScreen from './src/screens/StartupScreen';
 import { COLORS } from './src/theme';
+   
+
 
 const linking = {
   prefixes: ['authmobileapp://'],
